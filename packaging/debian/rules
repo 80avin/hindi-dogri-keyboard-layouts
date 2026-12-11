@@ -1,0 +1,10 @@
+#!/usr/bin/make -f
+# Draft -- not published yet. See README-packaging.md.
+%:
+	dh $@
+
+override_dh_auto_build:
+	python3 tools/generate.py --check
+
+override_dh_auto_install:
+	DESTDIR=$(CURDIR)/debian/hin-wx-ext-keyboard ./install.sh --system

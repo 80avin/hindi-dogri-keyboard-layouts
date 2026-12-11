@@ -1,0 +1,21 @@
+# Draft PKGBUILD -- not published yet. See README-packaging.md.
+pkgname=hin-wx-ext-keyboard
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Hindi Wx-extended and Dogri (Takri) phonetic keyboard layouts"
+arch=('any')
+license=('custom')  # draft: set the real license before publishing
+depends=('xkeyboard-config')
+source=()
+sha256sums=()
+
+build() {
+    cd "$srcdir"
+    python3 tools/generate.py --check
+}
+
+package() {
+    cd "$srcdir"
+    DESTDIR="$pkgdir" ./install.sh --system
+    install -Dm644 README.md "$pkgdir/usr/share/doc/$pkgname/README.md"
+}

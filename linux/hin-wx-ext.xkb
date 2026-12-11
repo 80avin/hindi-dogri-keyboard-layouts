@@ -1,0 +1,121 @@
+// hin-wx-ext -- Hindi (Wx, extended). Append to /usr/share/X11/xkb/symbols/in
+// (install.sh does this; select with --hin-wx-ext for this layout only).
+// Levels: 1 = base, 2 = Shift, 3 = AltGr (Right Alt), 4 = AltGr+Shift.
+
+partial alphanumeric_keys
+xkb_symbols "hin-wx-ext" {
+
+    name[Group1] = "Hindi (Wx, extended)";
+    key.type[group1] = "FOUR_LEVEL";
+
+    // ------------------------------------------------------------------
+    // Number row. Level 1 = Devanagari digit (as in hin-wx).
+    // ------------------------------------------------------------------
+    key <TLDE> { [ grave,        asciitilde, 2,            3] };
+    key <AE01> { [ U0967,        exclam] };
+    // EXT: U+20A8 RUPEE SIGN (Rs) -- in hin-kagapa on level 4 of this key.
+    key <AE02> { [ U0968,        at,         U20A8] };
+    key <AE03> { [ U0969,        numbersign] };
+    key <AE04> { [ U096A,        dollar,     U20B9] }; // Rupee sign (already in hin-wx)
+    key <AE05> { [ U096B,        percent] };
+    // EXT: U+200C ZERO WIDTH NON-JOINER (ZWNJ, invisible): prevents joining,
+    // keeps the halant visible. Type after virama, e.g. ka+virama+ZWNJ+ssa.
+    // Hin-kagapa level 4 on this key; here level 3.
+    key <AE06> { [ U096C,        asciicircum, U200C] };
+    // EXT: U+200D ZERO WIDTH JOINER (ZWJ, invisible): forces joining, shows
+    // the conjunct half-form. Type after virama, e.g. ka+virama+ZWJ+ssa.
+    // Hin-kagapa level 4 on this key; here level 3.
+    key <AE07> { [ U096D,        ampersand,   U200D] };
+    key <AE08> { [ U096E,        asterisk] };
+    key <AE09> { [ U096F,        parenleft] };
+    // EXT: U+0970 DEVANAGARI ABBREVIATION SIGN -- hin-kagapa level 4 here.
+    // (WX-plus for Windows puts it on Ctrl+Alt+period instead.)
+    key <AE10> { [ U0966,        parenright,  U0970] };
+    // EXT: U+0952 DEVANAGARI STRESS SIGN ANUDATTA -- hin-kagapa level 3 here.
+    key <AE11> { [ minus,        underscore,  U0952] };
+    // EXT: U+0951 DEVANAGARI STRESS SIGN UDATTA -- hin-kagapa level 3 on AC11;
+    // placed here next to its pair U+0952 on AE11.
+    key <AE12> { [ equal,        plus,        U0951] };
+
+    // ------------------------------------------------------------------
+    // Top letter row (QWERTY row). Same keys as hin-wx unless marked EXT.
+    // ------------------------------------------------------------------
+    key <AD01> { [ U0943,        U0944,      U090B,       U0960] }; // vocalic R matras/letters (hin-wx)
+    key <AD02> { [ U0924,        U0925] }; // ta tha (hin-wx)
+    key <AD03> { [ U0947,        U0948,      U090F,       U0910] }; // e ai E AI (hin-wx; full, no room for short-e pair)
+    // EXT: U+0931 DEVANAGARI LETTER RRA -- hin-kagapa level 4 on this key;
+    // here level 3, next to RA (U+0930) on the same key.
+    key <AD04> { [ U0930,        U0937,      U0931] }; // ra ssa (hin-wx)
+    key <AD05> { [ U091F,        U0920] }; // tta ttha (hin-wx)
+    // EXT (3): U+095F ya-nukta (level 2), U+0946 short-e matra (level 3),
+    // U+090E short-e letter (level 4). In hin-kagapa the short-e pair is on
+    // the E key, but that key is already full in hin-wx; Y had free levels.
+    key <AD06> { [ U092F,        U095F, U0946, U090E] }; // ya (hin-wx)
+    key <AD07> { [ U0941,        U0942,      U0909,       U090A] }; // u uu U UU (hin-wx)
+    key <AD08> { [ U093F,        U0940,      U0907,       U0908] }; // i ii I II (hin-wx)
+    key <AD09> { [ U094B,        U094C,      U0913,       U0914] }; // o au O AU (hin-wx; full, no room for short-o pair)
+    // EXT: U+095E DEVANAGARI LETTER FA -- hin-kagapa level 3 on this key.
+    key <AD10> { [ U092A,        U092B,      U095E] }; // pa pha (hin-wx)
+    key <AD11> { [ bracketleft,  braceleft] };
+    key <AD12> { [ bracketright, braceright] };
+    key <BKSL> { [ backslash,    bar,        U0964,       U0965] }; // danda, double danda (hin-wx)
+
+    // ------------------------------------------------------------------
+    // Home row.
+    // ------------------------------------------------------------------
+    key <AC01> { [ U094D,        U093E,      U0905,       U0906] }; // virama, aa-matra, A, AA (hin-wx; full)
+    key <AC02> { [ U0938,        U0936] }; // sa sha (hin-wx)
+    // EXT (2): U+095C DA-with-nukta (level 3), U+095D DHA-with-nukta (level 4).
+    // In hin-kagapa these are on W (level 3/4); placed here on D, the key
+    // that already types DA/DHA in hin-wx -- easier to find and remember.
+    key <AC03> { [ U0921,        U0922,      U095C, U095D] }; // dda ddha (hin-wx)
+    key <AC04> { [ U0919,        U091E] }; // nga nya (hin-wx)
+    // EXT: U+095A DEVANAGARI LETTER GHHA (ga-nukta) -- hin-kagapa level 3 here.
+    key <AC05> { [ U0917,        U0918,      U095A] }; // ga gha (hin-wx)
+    // EXT (2): U+1CF5 VEDIC SIGN JIHVAMULIYA, U+1CF6 VEDIC SIGN UPADHMANIYA
+    // -- hin-kagapa levels 3/4 on this key.
+    key <AC06> { [ U0939,        U0903,      U1CF5, U1CF6] }; // ha visarga (hin-wx)
+    // EXT: U+095B DEVANAGARI LETTER ZA (ja-nukta) -- hin-kagapa level 3 here.
+    key <AC07> { [ U091C,        U091D,      U095B] }; // ja jha (hin-wx)
+    // EXT (2): U+0958 QA (ka-nukta), U+0959 KHHA (kha-nukta)
+    // -- hin-kagapa levels 3/4 on this key.
+    key <AC08> { [ U0915,        U0916,      U0958, U0959] }; // ka kha (hin-wx)
+    key <AC09> { [ U0932,        U0962,      U0933,       U090C] }; // la, vocalic-L-matra, lla, vocalic L (hin-wx; full)
+    // EXT (2): U+1CF2 VEDIC SIGN ARDHAVISARGA,
+    // U+1CF3 VEDIC SIGN ROTATED ARDHAVISARGA -- hin-kagapa levels 3/4 here.
+    key <AC10> { [ semicolon,    colon,      U1CF2, U1CF3] };
+    // EXT (2): U+201C LEFT DOUBLE QUOTATION MARK (level 3),
+    // U+201D RIGHT DOUBLE QUOTATION MARK (level 4).
+    // In hin-kagapa U+201D is level 4 here and U+201C is on TLDE; TLDE is
+    // full in hin-wx, so both quotes sit together on the quote key.
+    key <AC11> { [ apostrophe,   quotedbl,   U201C, U201D] };
+
+    // ------------------------------------------------------------------
+    // Bottom letter row.
+    // ------------------------------------------------------------------
+    // Note: U+093D AVAGRAHA () is level 3 here, exactly as in hin-wx --
+    // it was never missing, just on AltGr+Z.
+    key <AB01> { [ U0901,        U093C,      U093D,       U0950] }; // candrabindu, nukta, avagraha, OM (hin-wx; full)
+    // EXT: U+0934 DEVANAGARI LETTER LLLA -- hin-kagapa level 3 on this key.
+    key <AB02> { [ U0926,        U0927,      U0934] }; // da dha (hin-wx)
+    key <AB03> { [ U091A,        U091B] }; // ca cha (hin-wx)
+    // EXT (3): U+094A short-o matra (level 2), U+0912 short-o letter
+    // (level 3), U+0972 candra-A letter (level 4). In hin-kagapa the
+    // short-o pair is on the O key, but that key is full in hin-wx.
+    // WX-plus (Windows) also puts its extra candra vowels on V, so V is
+    // the established "extra vowel" key in the Wx family.
+    key <AB04> { [ U0935,        U094A, U0912, U0972] }; // va (hin-wx)
+    key <AB05> { [ U092C,        U092D] }; // ba bha (hin-wx)
+    // EXT: U+0929 DEVANAGARI LETTER NNNA -- hin-kagapa level 3 on this key.
+    key <AB06> { [ U0928,        U0923,      U0929] }; // na nna (hin-wx)
+    key <AB07> { [ U092E,        U0902] }; // ma anusvara (hin-wx)
+    // EXT (2): U+0945 candra-e matra (level 3), U+090D candra-e letter
+    // (level 4) -- hin-kagapa levels 3/4 on this key (comma).
+    key <AB08> { [ comma,        less,       U0945, U090D] };
+    // EXT (2): U+0949 candra-o matra (level 3), U+0911 candra-o letter
+    // (level 4) -- hin-kagapa levels 3/4 on this key (period).
+    key <AB09> { [ period,       greater,    U0949, U0911] };
+    key <AB10> { [ slash,        question] };
+
+    include "level3(ralt_switch)"
+};

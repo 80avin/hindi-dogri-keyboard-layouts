@@ -1,0 +1,1090 @@
+[
+  [
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "१",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "!",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "२",
+        "popup": {
+          "relevant": [
+            {
+              "label": "₨"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "@",
+        "popup": {
+          "relevant": [
+            {
+              "label": "₨"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "३",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "#",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "४",
+        "popup": {
+          "relevant": [
+            {
+              "label": "₹"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "$",
+        "popup": {
+          "relevant": [
+            {
+              "label": "₹"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "५",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "%",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "६",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ZWNJ",
+              "code": 8204
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "^",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ZWNJ",
+              "code": 8204
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "७",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ZWJ",
+              "code": 8205
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "&",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ZWJ",
+              "code": 8205
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "८",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "*",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "९",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "(",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "०",
+        "popup": {
+          "relevant": [
+            {
+              "label": "॰"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": ")",
+        "popup": {
+          "relevant": [
+            {
+              "label": "॰"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "-",
+        "popup": {
+          "relevant": [
+            {
+              "label": "◌॒",
+              "code": 2386
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "_",
+        "popup": {
+          "relevant": [
+            {
+              "label": "◌॒",
+              "code": 2386
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "=",
+        "popup": {
+          "relevant": [
+            {
+              "label": "◌॑",
+              "code": 2385
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "+",
+        "popup": {
+          "relevant": [
+            {
+              "label": "◌॑",
+              "code": 2385
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    }
+  ],
+  [
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "◌ृ",
+        "code": 2371,
+        "popup": {
+          "relevant": [
+            {
+              "label": "ऋ"
+            },
+            {
+              "label": "ॠ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "◌ॄ",
+        "code": 2372,
+        "popup": {
+          "relevant": [
+            {
+              "label": "ऋ"
+            },
+            {
+              "label": "ॠ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "त",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "थ",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "◌े",
+        "code": 2375,
+        "popup": {
+          "relevant": [
+            {
+              "label": "ए"
+            },
+            {
+              "label": "ऐ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "◌ै",
+        "code": 2376,
+        "popup": {
+          "relevant": [
+            {
+              "label": "ए"
+            },
+            {
+              "label": "ऐ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "र",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ऱ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "ष",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ऱ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "ट",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "ठ",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "य",
+        "popup": {
+          "relevant": [
+            {
+              "label": "◌ॆ",
+              "code": 2374
+            },
+            {
+              "label": "ऎ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "य़",
+        "popup": {
+          "relevant": [
+            {
+              "label": "◌ॆ",
+              "code": 2374
+            },
+            {
+              "label": "ऎ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "◌ु",
+        "code": 2369,
+        "popup": {
+          "relevant": [
+            {
+              "label": "उ"
+            },
+            {
+              "label": "ऊ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "◌ू",
+        "code": 2370,
+        "popup": {
+          "relevant": [
+            {
+              "label": "उ"
+            },
+            {
+              "label": "ऊ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "◌ि",
+        "code": 2367,
+        "popup": {
+          "relevant": [
+            {
+              "label": "इ"
+            },
+            {
+              "label": "ई"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "◌ी",
+        "code": 2368,
+        "popup": {
+          "relevant": [
+            {
+              "label": "इ"
+            },
+            {
+              "label": "ई"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "◌ो",
+        "code": 2379,
+        "popup": {
+          "relevant": [
+            {
+              "label": "ओ"
+            },
+            {
+              "label": "औ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "◌ौ",
+        "code": 2380,
+        "popup": {
+          "relevant": [
+            {
+              "label": "ओ"
+            },
+            {
+              "label": "औ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "प",
+        "popup": {
+          "relevant": [
+            {
+              "label": "फ़"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "फ",
+        "popup": {
+          "relevant": [
+            {
+              "label": "फ़"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "[",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "{",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "]",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "}",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "\\",
+        "popup": {
+          "relevant": [
+            {
+              "label": "।"
+            },
+            {
+              "label": "॥"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "|",
+        "popup": {
+          "relevant": [
+            {
+              "label": "।"
+            },
+            {
+              "label": "॥"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    }
+  ],
+  [
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "◌्",
+        "code": 2381,
+        "popup": {
+          "relevant": [
+            {
+              "label": "अ"
+            },
+            {
+              "label": "आ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "◌ा",
+        "code": 2366,
+        "popup": {
+          "relevant": [
+            {
+              "label": "अ"
+            },
+            {
+              "label": "आ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "स",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "श",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "ड",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ड़"
+            },
+            {
+              "label": "ढ़"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "ढ",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ड़"
+            },
+            {
+              "label": "ढ़"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "ङ",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "ञ",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "ग",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ग़"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "घ",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ग़"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "ह",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ᳵ"
+            },
+            {
+              "label": "ᳶ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "◌ः",
+        "code": 2307,
+        "popup": {
+          "relevant": [
+            {
+              "label": "ᳵ"
+            },
+            {
+              "label": "ᳶ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "ज",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ज़"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "झ",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ज़"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "क",
+        "popup": {
+          "relevant": [
+            {
+              "label": "क़"
+            },
+            {
+              "label": "ख़"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "ख",
+        "popup": {
+          "relevant": [
+            {
+              "label": "क़"
+            },
+            {
+              "label": "ख़"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "ल",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ळ"
+            },
+            {
+              "label": "ऌ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "◌ॢ",
+        "code": 2402,
+        "popup": {
+          "relevant": [
+            {
+              "label": "ळ"
+            },
+            {
+              "label": "ऌ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": ";",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ᳲ"
+            },
+            {
+              "label": "ᳳ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": ":",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ᳲ"
+            },
+            {
+              "label": "ᳳ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "'",
+        "popup": {
+          "relevant": [
+            {
+              "label": "“"
+            },
+            {
+              "label": "”"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "\"",
+        "popup": {
+          "relevant": [
+            {
+              "label": "“"
+            },
+            {
+              "label": "”"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    }
+  ],
+  [
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "◌ँ",
+        "code": 2305,
+        "popup": {
+          "relevant": [
+            {
+              "label": "ऽ"
+            },
+            {
+              "label": "ॐ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "◌़",
+        "code": 2364,
+        "popup": {
+          "relevant": [
+            {
+              "label": "ऽ"
+            },
+            {
+              "label": "ॐ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "द",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ऴ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "ध",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ऴ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "च",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "छ",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "व",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ऒ"
+            },
+            {
+              "label": "ॲ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "◌ॊ",
+        "code": 2378,
+        "popup": {
+          "relevant": [
+            {
+              "label": "ऒ"
+            },
+            {
+              "label": "ॲ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "ब",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "भ",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "न",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ऩ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "ण",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ऩ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "म",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "◌ं",
+        "code": 2306,
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": ",",
+        "popup": {
+          "relevant": [
+            {
+              "label": "◌ॅ",
+              "code": 2373
+            },
+            {
+              "label": "ऍ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "<",
+        "popup": {
+          "relevant": [
+            {
+              "label": "◌ॅ",
+              "code": 2373
+            },
+            {
+              "label": "ऍ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": ".",
+        "popup": {
+          "relevant": [
+            {
+              "label": "◌ॉ",
+              "code": 2377
+            },
+            {
+              "label": "ऑ"
+            }
+          ]
+        },
+        "groupId": -1
+      },
+      "shifted": {
+        "label": ">",
+        "popup": {
+          "relevant": [
+            {
+              "label": "◌ॉ",
+              "code": 2377
+            },
+            {
+              "label": "ऑ"
+            }
+          ]
+        },
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "/",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "?",
+        "groupId": -1
+      }
+    }
+  ]
+]
