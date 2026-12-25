@@ -1,0 +1,83 @@
+// doi-Dogr-wx -- Dogri (Dogra, phonetic). Append to /usr/share/X11/xkb/symbols/in
+// (install.sh does this; select with --doi-dogr-wx for this layout only).
+// Levels: 1 = base, 2 = Shift, 3 = AltGr (Right Alt), 4 = AltGr+Shift.
+
+partial alphanumeric_keys
+xkb_symbols "doi-Dogr-wx" {
+
+    name[Group1] = "Dogri (Dogra, phonetic)";
+    key.type[group1] = "FOUR_LEVEL";
+
+    // Phonetic (WX-style) Dogri layout in the Dogra script
+    // (assigned U+11800..U+1183B, block U+11800..U+1184F).
+    // Key positions deliberately mirror hin-wx/hin-wx-ext: same physical
+    // key = same sound, Dogra codepoint instead of Devanagari. See
+    // docs/doi-Dogr-wx.md for the full table and the (few) places where
+    // Dogra has no equivalent of a Devanagari character.
+    // Levels: 1 = base, 2 = Shift, 3 = AltGr, 4 = AltGr+Shift.
+
+    key <TLDE> { [ grave,        asciitilde, 2,            3] };
+    // Dogra has no digit codepoints; keep the Devanagari digits of hin-wx.
+    key <AE01> { [ U0967,        exclam] }; // Devanagari digit 1
+    key <AE02> { [ U0968,        at] };
+    key <AE03> { [ U0969,        numbersign] };
+    key <AE04> { [ U096A,        dollar,     U20B9] }; // + rupee sign (as in hin-wx)
+    key <AE05> { [ U096B,        percent] };
+    // ZWNJ/ZWJ as in hin-wx-ext: invisible controls that keep the virama
+    // visible (ZWNJ) or force the conjunct (ZWJ) after a virama.
+    key <AE06> { [ U096C,        asciicircum, U200C] }; // + ZWNJ
+    key <AE07> { [ U096D,        ampersand,   U200D] }; // + ZWJ
+    key <AE08> { [ U096E,        asterisk] };
+    key <AE09> { [ U096F,        parenleft] };
+    key <AE10> { [ U0966,        parenright] }; // Devanagari digit 0
+    key <AE11> { [ minus,        underscore] };
+    key <AE12> { [ equal,        plus] };
+
+    // Q: vocalic-R and vocalic-RR matras only; Dogra has no independent
+    // vocalic-R letters (hin-wx has them on levels 3/4).
+    key <AD01> { [ U11831,       U11832,     VoidSymbol,   VoidSymbol] };
+    key <AD02> { [ U11819,       U1181A] }; // ta tha
+    key <AD03> { [ U11833,       U11834,     U11806,       U11807] }; // e-matra, ai-matra, E, AI
+    key <AD04> { [ U11824,       U11828,     U1182B] }; // ra ssa, rra (as hin-wx-ext)
+    key <AD05> { [ U11814,       U11815] }; // tta ttha
+    key <AD06> { [ U11823] }; // ya
+    key <AD07> { [ U1182F,       U11830,     U11804,       U11805] }; // u, uu matras; U, UU
+    key <AD08> { [ U1182D,       U1182E,     U11802,       U11803] }; // i, ii matras; I, II
+    key <AD09> { [ U11835,       U11836,     U11808,       U11809] }; // o, au matras; O, AU
+    key <AD10> { [ U1181E,       U1181F] }; // pa pha
+    key <AD11> { [ bracketleft,  braceleft] };
+    key <AD12> { [ bracketright, braceright] };
+    // Dogra has no danda codepoint; Devanagari dandas kept as in hin-wx.
+    key <BKSL> { [ backslash,    bar,        U0964,       U0965] };
+
+    key <AC01> { [ U11839,       U1182C,     U11800,       U11801] }; // virama, aa-matra, A, AA
+    key <AC02> { [ U11829,       U11827] }; // sa sha
+    key <AC03> { [ U11816,       U11817] }; // dda ddha
+    key <AC04> { [ U1180E,       U11813] }; // nga nya
+    key <AC05> { [ U1180C,       U1180D] }; // ga gha
+    key <AC06> { [ U1182A,       U11838] }; // ha visarga
+    key <AC07> { [ U11811,       U11812] }; // ja jha
+    // ka kha only: Dogra has no archaic KHA (unlike Takri U+116B8).
+    key <AC08> { [ U1180A,       U1180B] };
+    // la only: Dogra has no vocalic-L letters/matras and no separate LLA
+    // letter (write LA + nukta for lla; see docs).
+    key <AC09> { [ U11825] }; // la
+    key <AC10> { [ semicolon,    colon] };
+    key <AC11> { [ apostrophe,   quotedbl] };
+
+    // Z holds the two Dogra signs on the base levels so they stay easy to
+    // reach (hin-wx has candrabindu/nukta/avagraha/OM here; Dogra has only
+    // these two signs), levels 3-4 void.
+    key <AB01> { [ U1183A,       U1183B] }; // nukta, abbreviation
+    key <AB02> { [ U1181B,       U1181C] }; // da dha
+    key <AB03> { [ U1180F,       U11810] }; // ca cha
+    key <AB04> { [ U11826] }; // va
+    key <AB05> { [ U11820,       U11821] }; // ba bha
+    key <AB06> { [ U1181D,       U11818] }; // na nna
+    key <AB07> { [ U11822,       U11837] }; // ma anusvara (as hin-wx)
+    key <AB08> { [ comma,        less] };
+    key <AB09> { [ period,       greater] };
+    key <AB10> { [ slash,        question] };
+
+    include "level3(ralt_switch)"
+};

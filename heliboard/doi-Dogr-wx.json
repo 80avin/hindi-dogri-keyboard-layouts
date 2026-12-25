@@ -3,7 +3,7 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑛁",
+        "label": "१",
         "groupId": -1
       },
       "shifted": {
@@ -14,7 +14,7 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑛂",
+        "label": "२",
         "groupId": -1
       },
       "shifted": {
@@ -25,7 +25,7 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑛃",
+        "label": "३",
         "groupId": -1
       },
       "shifted": {
@@ -36,7 +36,7 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑛄",
+        "label": "४",
         "popup": {
           "relevant": [
             {
@@ -61,7 +61,7 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑛅",
+        "label": "५",
         "groupId": -1
       },
       "shifted": {
@@ -72,29 +72,61 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑛆",
+        "label": "६",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ZWNJ",
+              "code": 8204
+            }
+          ]
+        },
         "groupId": -1
       },
       "shifted": {
         "label": "^",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ZWNJ",
+              "code": 8204
+            }
+          ]
+        },
         "groupId": -1
       }
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑛇",
+        "label": "७",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ZWJ",
+              "code": 8205
+            }
+          ]
+        },
         "groupId": -1
       },
       "shifted": {
         "label": "&",
+        "popup": {
+          "relevant": [
+            {
+              "label": "ZWJ",
+              "code": 8205
+            }
+          ]
+        },
         "groupId": -1
       }
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑛈",
+        "label": "८",
         "groupId": -1
       },
       "shifted": {
@@ -105,7 +137,7 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑛉",
+        "label": "९",
         "groupId": -1
       },
       "shifted": {
@@ -116,7 +148,7 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑛀",
+        "label": "०",
         "groupId": -1
       },
       "shifted": {
@@ -149,46 +181,56 @@
   ],
   [
     {
-      "type": "placeholder"
-    },
-    {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚙",
+        "label": "◌𑠱",
+        "code": 71729,
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚚",
+        "label": "◌𑠲",
+        "code": 71730,
         "groupId": -1
       }
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "◌𑚲",
-        "code": 71346,
+        "label": "𑠙",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "𑠚",
+        "groupId": -1
+      }
+    },
+    {
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "◌𑠳",
+        "code": 71731,
         "popup": {
           "relevant": [
             {
-              "label": "𑚆"
+              "label": "𑠆"
             },
             {
-              "label": "𑚇"
+              "label": "𑠇"
             }
           ]
         },
         "groupId": -1
       },
       "shifted": {
-        "label": "◌𑚳",
-        "code": 71347,
+        "label": "◌𑠴",
+        "code": 71732,
         "popup": {
           "relevant": [
             {
-              "label": "𑚆"
+              "label": "𑠆"
             },
             {
-              "label": "𑚇"
+              "label": "𑠇"
             }
           ]
         },
@@ -198,56 +240,70 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚤",
+        "label": "𑠤",
+        "popup": {
+          "relevant": [
+            {
+              "label": "𑠫"
+            }
+          ]
+        },
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚪",
+        "label": "𑠨",
+        "popup": {
+          "relevant": [
+            {
+              "label": "𑠫"
+            }
+          ]
+        },
         "groupId": -1
       }
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚔",
+        "label": "𑠔",
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚕",
+        "label": "𑠕",
         "groupId": -1
       }
     },
     {
-      "label": "𑚣",
+      "label": "𑠣",
       "groupId": -1
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "◌𑚰",
-        "code": 71344,
+        "label": "◌𑠯",
+        "code": 71727,
         "popup": {
           "relevant": [
             {
-              "label": "𑚄"
+              "label": "𑠄"
             },
             {
-              "label": "𑚅"
+              "label": "𑠅"
             }
           ]
         },
         "groupId": -1
       },
       "shifted": {
-        "label": "◌𑚱",
-        "code": 71345,
+        "label": "◌𑠰",
+        "code": 71728,
         "popup": {
           "relevant": [
             {
-              "label": "𑚄"
+              "label": "𑠄"
             },
             {
-              "label": "𑚅"
+              "label": "𑠅"
             }
           ]
         },
@@ -257,30 +313,30 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "◌𑚮",
-        "code": 71342,
+        "label": "◌𑠭",
+        "code": 71725,
         "popup": {
           "relevant": [
             {
-              "label": "𑚂"
+              "label": "𑠂"
             },
             {
-              "label": "𑚃"
+              "label": "𑠃"
             }
           ]
         },
         "groupId": -1
       },
       "shifted": {
-        "label": "◌𑚯",
-        "code": 71343,
+        "label": "◌𑠮",
+        "code": 71726,
         "popup": {
           "relevant": [
             {
-              "label": "𑚂"
+              "label": "𑠂"
             },
             {
-              "label": "𑚃"
+              "label": "𑠃"
             }
           ]
         },
@@ -290,30 +346,30 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "◌𑚴",
-        "code": 71348,
+        "label": "◌𑠵",
+        "code": 71733,
         "popup": {
           "relevant": [
             {
-              "label": "𑚈"
+              "label": "𑠈"
             },
             {
-              "label": "𑚉"
+              "label": "𑠉"
             }
           ]
         },
         "groupId": -1
       },
       "shifted": {
-        "label": "◌𑚵",
-        "code": 71349,
+        "label": "◌𑠶",
+        "code": 71734,
         "popup": {
           "relevant": [
             {
-              "label": "𑚈"
+              "label": "𑠈"
             },
             {
-              "label": "𑚉"
+              "label": "𑠉"
             }
           ]
         },
@@ -323,11 +379,11 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚞",
+        "label": "𑠞",
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚟",
+        "label": "𑠟",
         "groupId": -1
       }
     },
@@ -389,30 +445,30 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "◌𑚶",
-        "code": 71350,
+        "label": "◌𑠹",
+        "code": 71737,
         "popup": {
           "relevant": [
             {
-              "label": "𑚀"
+              "label": "𑠀"
             },
             {
-              "label": "𑚁"
+              "label": "𑠁"
             }
           ]
         },
         "groupId": -1
       },
       "shifted": {
-        "label": "◌𑚭",
-        "code": 71341,
+        "label": "◌𑠬",
+        "code": 71724,
         "popup": {
           "relevant": [
             {
-              "label": "𑚀"
+              "label": "𑠀"
             },
             {
-              "label": "𑚁"
+              "label": "𑠁"
             }
           ]
         },
@@ -422,97 +478,83 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚨",
+        "label": "𑠩",
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚧",
+        "label": "𑠧",
         "groupId": -1
       }
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚖",
+        "label": "𑠖",
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚗",
+        "label": "𑠗",
         "groupId": -1
       }
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚎",
+        "label": "𑠎",
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚓",
+        "label": "𑠓",
         "groupId": -1
       }
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚌",
+        "label": "𑠌",
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚍",
+        "label": "𑠍",
         "groupId": -1
       }
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚩",
+        "label": "𑠪",
         "groupId": -1
       },
       "shifted": {
-        "label": "◌𑚬",
-        "code": 71340,
+        "label": "◌𑠸",
+        "code": 71736,
         "groupId": -1
       }
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚑",
+        "label": "𑠑",
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚒",
+        "label": "𑠒",
         "groupId": -1
       }
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚊",
-        "popup": {
-          "relevant": [
-            {
-              "label": "𑚸"
-            }
-          ]
-        },
+        "label": "𑠊",
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚋",
-        "popup": {
-          "relevant": [
-            {
-              "label": "𑚸"
-            }
-          ]
-        },
+        "label": "𑠋",
         "groupId": -1
       }
     },
     {
-      "label": "𑚥",
+      "label": "𑠥",
       "groupId": -1
     },
     {
@@ -542,81 +584,74 @@
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "◌𑚫",
-        "code": 71339,
-        "popup": {
-          "relevant": [
-            {
-              "label": "𑚹"
-            }
-          ]
-        },
+        "label": "◌𑠺",
+        "code": 71738,
         "groupId": -1
       },
       "shifted": {
-        "label": "◌𑚷",
-        "code": 71351,
-        "popup": {
-          "relevant": [
-            {
-              "label": "𑚹"
-            }
-          ]
-        },
+        "label": "𑠻",
         "groupId": -1
       }
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚛",
+        "label": "𑠛",
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚜",
+        "label": "𑠜",
         "groupId": -1
       }
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚏",
+        "label": "𑠏",
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚐",
+        "label": "𑠐",
         "groupId": -1
       }
     },
     {
-      "label": "𑚦",
+      "label": "𑠦",
       "groupId": -1
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚠",
+        "label": "𑠠",
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚡",
+        "label": "𑠡",
         "groupId": -1
       }
     },
     {
       "$": "shift_state_selector",
       "unshifted": {
-        "label": "𑚝",
+        "label": "𑠝",
         "groupId": -1
       },
       "shifted": {
-        "label": "𑚘",
+        "label": "𑠘",
         "groupId": -1
       }
     },
     {
-      "label": "𑚢",
-      "groupId": -1
+      "$": "shift_state_selector",
+      "unshifted": {
+        "label": "𑠢",
+        "groupId": -1
+      },
+      "shifted": {
+        "label": "◌𑠷",
+        "code": 71735,
+        "groupId": -1
+      }
     },
     {
       "$": "shift_state_selector",

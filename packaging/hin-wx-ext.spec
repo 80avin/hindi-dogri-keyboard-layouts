@@ -2,7 +2,7 @@
 Name:           hin-wx-ext-keyboard
 Version:        0.1.0
 Release:        1%{?dist}
-Summary:        Hindi Wx-extended and Dogri (Takri) phonetic keyboard layouts
+Summary:        Hindi Wx-extended and Dogri (Dogra) phonetic keyboard layouts
 License:        LicenseRef-Proprietary  # draft: set the real license before publishing
 BuildRequires:  python3
 Requires:       xkeyboard-config
@@ -10,7 +10,7 @@ BuildArch:      noarch
 
 %description
 hin-wx-ext adds the characters hin-kagapa has but hin-wx lacks, on the
-same keys. doi-Takr-wx is a phonetic Dogri layout in the Takri script.
+same keys. doi-Dogr-wx is a phonetic Dogri layout in the Dogra script.
 
 %prep
 # (source tree unpacked here)

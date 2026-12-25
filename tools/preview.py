@@ -83,7 +83,7 @@ def render(name, keys):
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" '
-        f'font-family="Noto Sans Takri, Noto Sans Devanagari, sans-serif">',
+        f'font-family="Noto Serif Dogra, Noto Sans Devanagari, sans-serif">',
         f'<rect width="{width}" height="{height}" fill="#ececec"/>',
         f'<text x="{PAD}" y="{PAD + 18}" font-size="17" font-weight="bold" '
         f'fill="#222">{escape(title)} ({escape(name)})</text>',
@@ -200,8 +200,16 @@ def render(name, keys):
 
     zwj_at, zwnj_at = joiner_note(0x200D), joiner_note(0x200C)
     if zwj_at and zwnj_at:
-        ex_zwj = "\u0915\u094d\u200d\u0937"    # ka+virama+ZWJ+ssa -> joined
-        ex_zwnj = "\u0915\u094d\u200c\u0937"   # ka+virama+ZWNJ+ssa -> halant visible
+        if any(cp is not None and 0x11800 <= cp <= 0x1184F
+               for levels in keys.values() for cp in levels):
+            # Dogra is supplementary-plane: \U (8 hex digits), not \u.
+            # Noto Serif Dogra has no half forms, so virama+ZWJ+C renders
+            # with a visible halant like ZWNJ; show the joined result instead.
+            ex_zwj = "\U0001180A\U00011839\U00011828"   # ka+virama+ssa -> conjunct
+            ex_zwnj = "\U0001180A\U00011839\u200C\U00011828"  # +ZWNJ -> halant visible
+        else:
+            ex_zwj = "\u0915\u094d\u200d\u0937"    # ka+virama+ZWJ+ssa -> joined
+            ex_zwnj = "\u0915\u094d\u200c\u0937"   # ka+virama+ZWNJ+ssa -> halant visible
         out += [
             f'<text x="{width - PAD}" y="{ky + 14}" font-size="11" '
             f'text-anchor="end" xml:space="preserve"><tspan {lab}>ZWJ ({zwj_at}):</tspan>'

@@ -2,7 +2,7 @@
 pkgname=hin-wx-ext-keyboard
 pkgver=0.1.0
 pkgrel=1
-pkgdesc="Hindi Wx-extended and Dogri (Takri) phonetic keyboard layouts"
+pkgdesc="Hindi Wx-extended and Dogri (Dogra) phonetic keyboard layouts"
 arch=('any')
 license=('custom')  # draft: set the real license before publishing
 depends=('xkeyboard-config')

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate Windows (.klc) and HeliBoard layouts from the Linux XKB layout.
 
-Single source of truth: linux/hin-wx-ext.xkb + linux/doi-Takr-wx.xkb
+Single source of truth: linux/hin-wx-ext.xkb + linux/doi-Dogr-wx.xkb
 Edit that file, re-run this script, commit all outputs together.
 
     python3 tools/generate.py            # regenerate windows/ + heliboard/
@@ -15,9 +15,9 @@ Level mapping
 Windows has no Right-Alt level in a .klc LAYOUT table; Ctrl+Alt is the
 physical equivalent used by WX-plus and other AltGr layouts.
 
-Supplementary-plane characters (Takri, U+11680+) do not fit in a single
+Supplementary-plane characters (Dogra, U+11800+) do not fit in a single
 KLC LAYOUT cell (one UTF-16 code unit). They are written as the full
-codepoint (e.g. 11680) and, for the AltGr columns, also as surrogate-pair
+codepoint (e.g. 11819) and, for the AltGr columns, also as surrogate-pair
 LIGATURE entries -- see README.md "Windows" for the MSKLC caveat.
 """
 import argparse
@@ -30,7 +30,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE_FILES = [ROOT / "linux" / "hin-wx-ext.xkb",
-                ROOT / "linux" / "doi-Takr-wx.xkb"]
+                ROOT / "linux" / "doi-Dogr-wx.xkb"]
 
 
 def load_layouts():
@@ -101,10 +101,10 @@ META = {
         "localename": "hi-IN", "localeid": "00000439",
         "description": "Hindi (Wx, extended)", "langname": "Hindi (India)",
     },
-    "doi-Takr-wx": {
-        "kbd": "DOI_TAKRWX", "title": "Dogri Takri Wx",
+    "doi-Dogr-wx": {
+        "kbd": "DOI_DOGRWX", "title": "Dogri Dogra Wx",
         "localename": "hi-IN", "localeid": "00000439",
-        "description": "Dogri (Takri, phonetic)", "langname": "Dogri (India)",
+        "description": "Dogri (Dogra, phonetic)", "langname": "Dogri (India)",
     },
 }
 
@@ -131,9 +131,12 @@ EXPECTED_WX = frozenset({
     0x094D, 0x0950, 0x0960, 0x0962, 0x0964, 0x0965, 0x0966, 0x0967, 0x0968, 0x0969, 0x096A, 0x096B,
     0x096C, 0x096D, 0x096E, 0x096F, 0x20B9,
 })
-# Takri (U+11680..U+116B9 contiguous, plus digits U+116C0..U+116C9).
-EXPECTED_TAKRI = set(range(0x11680, 0x116BA)) | set(range(0x116C0, 0x116CA))
-TAKRI_ALLOWED_EXTRA = {0x20B9, 0x0964, 0x0965}
+# Every assigned Dogra codepoint (U+11800..U+1183B; the block runs to U+1184F).
+EXPECTED_DOGRA = set(range(0x11800, 0x1183C))
+# Devanagari digits (Dogra has no digit codepoints), dandas, rupee,
+# and the script-independent ZWJ/ZWNJ.
+DOGRA_ALLOWED_EXTRA = set(range(0x0966, 0x0970)) | {
+    0x20B9, 0x0964, 0x0965, 0x200C, 0x200D}
 
 
 def keysym_to_cp(token, strict=True):
@@ -508,8 +511,8 @@ def make_heliboard_json(keys):
 FUTO_META = {
     "hin-wx-ext": ("hi", "Hindi Wx layout extended with the characters "
                    "hin-kagapa has but hin-wx lacks."),
-    "doi-Takr-wx": ("doi", "Phonetic (Wx-style) Dogri layout in the "
-                    "Takri script."),
+    "doi-Dogr-wx": ("doi", "Phonetic (Wx-style) Dogri layout in the "
+                    "Dogra script."),
 }
 FUTO_ROWS = [
     ("numbers", ["TLDE"] + [f"AE{i:02d}" for i in range(1, 13)]),
@@ -572,9 +575,9 @@ def check(layouts):
     if set(layouts) != set(META):
         problems.append(f"layouts {sorted(layouts)} != META {sorted(META)}")
     ext = layouts.get("hin-wx-ext")
-    doi = layouts.get("doi-Takr-wx")
+    doi = layouts.get("doi-Dogr-wx")
     if ext is None or doi is None:
-        problems.append("source file must define both hin-wx-ext and doi-Takr-wx")
+        problems.append("source file must define both hin-wx-ext and doi-Dogr-wx")
         return problems
     for name, keys in layouts.items():
         if set(keys) != set(KLC_ORDER):
@@ -611,17 +614,17 @@ def check(layouts):
         if sys_wx and sys_wx != EXPECTED_WX:
             print("note: system hin-wx differs from the pinned reference; "
                   "using the pinned set (see EXPECTED_WX)", file=sys.stderr)
-    # doi-Takr-wx: every assigned Takri codepoint exactly covered.
+    # doi-Dogr-wx: every assigned Dogra codepoint exactly covered.
     doi_cps = codepoints(doi)
-    takri_present = {cp for cp in doi_cps if 0x11680 <= cp <= 0x116CF}
-    if takri_present != EXPECTED_TAKRI:
+    dogra_present = {cp for cp in doi_cps if 0x11800 <= cp <= 0x1184F}
+    if dogra_present != EXPECTED_DOGRA:
         problems.append(
-            "doi-Takr-wx Takri coverage drifted:\n  missing "
-            f"{sorted(hex(c) for c in EXPECTED_TAKRI - takri_present)}\n  unexpected "
-            f"{sorted(hex(c) for c in takri_present - EXPECTED_TAKRI)}")
-    extra = {cp for cp in doi_cps if cp >= 0x80 and not (0x11680 <= cp <= 0x116CF)} - TAKRI_ALLOWED_EXTRA
+            "doi-Dogr-wx Dogra coverage drifted:\n  missing "
+            f"{sorted(hex(c) for c in EXPECTED_DOGRA - dogra_present)}\n  unexpected "
+            f"{sorted(hex(c) for c in dogra_present - EXPECTED_DOGRA)}")
+    extra = {cp for cp in doi_cps if cp >= 0x80 and not (0x11800 <= cp <= 0x1184F)} - DOGRA_ALLOWED_EXTRA
     if extra:
-        problems.append(f"doi-Takr-wx unexpected non-Takri codepoints: "
+        problems.append(f"doi-Dogr-wx unexpected non-Dogra codepoints: "
                         f"{sorted(hex(c) for c in extra)}")
     # Every supplementary-plane output must have a surrogate-pair ligature
     # row at the matching modifier (Windows cannot hold it in one cell).
@@ -670,7 +673,7 @@ def main():
             print(" -", p, file=sys.stderr)
         return 1
     print(f"coverage OK: hin-wx-ext = hin-wx + {len(EXPECTED_EXT)} EXT chars; "
-          "doi-Takr-wx covers all 68 Takri codepoints")
+          f"doi-Dogr-wx covers all {len(EXPECTED_DOGRA)} Dogra codepoints")
 
     outputs = {}
     for name, keys in layouts.items():

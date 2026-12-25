@@ -2,14 +2,14 @@
 
 show_help() {
   cat <<'EOF'
-Install hin-wx-ext and/or doi-Takr-wx into the XKB configuration.
+Install hin-wx-ext and/or doi-Dogr-wx into the XKB configuration.
 Each layout can be installed and removed independently.
 
   ./install.sh [options]   (default: both layouts)
 
 Options:
   --hin-wx-ext     select only the Hindi (Wx, extended) layout
-  --doi-takr-wx    select only the Dogri (Takri, phonetic) layout
+  --doi-dogr-wx    select only the Dogri (Dogra, phonetic) layout
   --user           user install: $XKB_CONFIG_ROOT or ~/.xkb (default)
   --system         system install: /usr/share/X11/xkb (sudo), or under
                     $DESTDIR when DESTDIR is set (packaging staging)
@@ -17,7 +17,7 @@ Options:
   --dry-run        print what would happen, change nothing
 
 With no layout flag, both layouts are selected. Layouts can be added
-one at a time: installing hin-wx-ext first and doi-Takr-wx later works.
+one at a time: installing hin-wx-ext first and doi-Dogr-wx later works.
 
 Environment (mainly for testing and distro packaging):
   XKB_ROOT     xkb tree to read/patch for --system (default /usr/share/X11/xkb)
@@ -41,7 +41,7 @@ cd "$SCRIPT_DIR"
 
 BEGIN_MARK="# >>> hin-wx-ext-keyboard BEGIN (added by install.sh)"
 END_MARK="# <<< hin-wx-ext-keyboard END"
-ALL_LAYOUTS=(hin-wx-ext doi-Takr-wx)
+ALL_LAYOUTS=(hin-wx-ext doi-Dogr-wx)
 
 snippet_for() { echo "linux/$1.xkb"; }
 xml_snippet_for() { echo "linux/$1.evdev.xml.snippet"; }
@@ -59,7 +59,7 @@ for arg in "$@"; do
   --uninstall) ACTION="uninstall" ;;
   --dry-run) DRY=1 ;;
   --hin-wx-ext) WANT_HIN=1 ;;
-  --doi-takr-wx) WANT_DOI=1 ;;
+  --doi-dogr-wx) WANT_DOI=1 ;;
   -h | --help)
     show_help
     exit 0
@@ -77,7 +77,7 @@ if [ "$WANT_HIN" = 0 ] && [ "$WANT_DOI" = 0 ]; then
   WANT_DOI=1
 fi
 [ "$WANT_HIN" = 1 ] && SELECTED+=(hin-wx-ext)
-[ "$WANT_DOI" = 1 ] && SELECTED+=(doi-Takr-wx)
+[ "$WANT_DOI" = 1 ] && SELECTED+=(doi-Dogr-wx)
 
 XKB_ROOT="${XKB_ROOT:-/usr/share/X11/xkb}"
 DESTDIR="${DESTDIR:-}"
@@ -339,7 +339,7 @@ total = 0
 for nm in names:
     text, n = remove_block(text, nm); total += n
 if total and begin in text and not any(f'xkb_symbols "{n}"' in text for n in names) \
-        and 'xkb_symbols "hin-wx-ext"' not in text and 'xkb_symbols "doi-Takr-wx"' not in text:
+        and 'xkb_symbols "hin-wx-ext"' not in text and 'xkb_symbols "doi-Dogr-wx"' not in text:
     a = text.index(begin); b = text.index(end, a) + len(end)
     text = text[:a].rstrip() + "\n" + text[b:].lstrip("\n")
 if total:
@@ -513,7 +513,7 @@ install_all() {
 
 Installed: ${SELECTED[*]}. Now select the layout:
   X11:     setxkbmap -layout in -variant hin-wx-ext
-           setxkbmap -layout in -variant doi-Takr-wx
+           setxkbmap -layout in -variant doi-Dogr-wx
   GNOME:   Settings > Keyboard > Input Sources > + > Hindi (Wx, extended)
            (log out/in if it does not appear yet)
   KDE:     Settings > Keyboard > Layouts. Note: KDE's layout *preview*

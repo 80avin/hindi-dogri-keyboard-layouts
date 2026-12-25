@@ -1,7 +1,7 @@
 # WX keyboard layouts
 
 - `hin-wx-ext`: Hindi Wx keyboard, extended.
-- `doi-Takr-wx`: Dogri in Takri script, phonetic (Wx-style).
+- `doi-Dogr-wx`: Dogri in Dogra script, phonetic (Wx-style).
 
 Linux is primary. Windows and Android layouts are generated from it.
 
@@ -32,7 +32,7 @@ Linux is primary. Windows and Android layouts are generated from it.
   Devanagari digits).
   Full list: [docs/hin-wx-ext-chars.md](docs/hin-wx-ext-chars.md).
 
-Joiner controls (invisible, AltGr level):
+Joiner controls (invisible, AltGr level, on the same keys in both layouts):
 
 - **ZWJ** (AltGr+7): force joining — show the conjunct half-form.
   Type after virama: क + ् + ZWJ + ष → क्ष
@@ -54,11 +54,11 @@ Levels everywhere:
 | Layout | Linux variant | Windows key | HeliBoard | FUTO |
 |---|---|---|---|---|
 | Hindi (Wx, extended) | `in(hin-wx-ext)` | HI_WXEXT | `heliboard/hin-wx-ext.{txt,json}` | `futo/hin-wx-ext.yaml` |
-| Dogri (Takri, phonetic) | `in(doi-Takr-wx)` | DOI_TAKRWX (experimental) | `heliboard/doi-Takr-wx.{txt,json}` | `futo/doi-Takr-wx.yaml` |
+| Dogri (Dogra, phonetic) | `in(doi-Dogr-wx)` | DOI_DOGRWX (experimental) | `heliboard/doi-Dogr-wx.{txt,json}` | `futo/doi-Dogr-wx.yaml` |
 
-- `doi-Takr-wx` mirrors the Hindi keys sound-for-sound in Takri.
-- It covers all 68 Takri codepoints (U+11680–U+116B9 and U+116C0–U+116C9).
-- Key map and gaps: [docs/doi-Takr-wx.md](docs/doi-Takr-wx.md).
+- `doi-Dogr-wx` mirrors the Hindi keys sound-for-sound in Dogra.
+- It covers all 60 assigned Dogra codepoints (U+11800–U+1183B; block U+11800–U+1184F).
+- Key map and gaps: [docs/doi-Dogr-wx.md](docs/doi-Dogr-wx.md).
 
 ## Screenshots
 
@@ -69,9 +69,9 @@ always match the layout source. SVG versions are in `docs/`.
 
 ![Hindi (Wx, extended) layout](docs/preview-hin-wx-ext.png)
 
-**Dogri (Takri, phonetic)**
+**Dogri (Dogra, phonetic)**
 
-![Dogri (Takri, phonetic) layout](docs/preview-doi-Takr-wx.png)
+![Dogri (Dogra, phonetic) layout](docs/preview-doi-Dogr-wx.png)
 
 Key corners (as in KDE preview): bottom-left = base ·
 top-left = Shift · bottom-right = AltGr ·
@@ -83,11 +83,11 @@ top-right = AltGr+Shift.
 
 ```sh
 ./install.sh
-setxkbmap -layout in -variant hin-wx-ext   # X11; or doi-Takr-wx
+setxkbmap -layout in -variant hin-wx-ext   # X11; or doi-Dogr-wx
 ```
 
 - Install one layout only: `./install.sh --hin-wx-ext` or
-  `./install.sh --doi-takr-wx` (default installs both; layouts can be
+  `./install.sh --doi-dogr-wx` (default installs both; layouts can be
   added later, and `--uninstall` with a flag removes only that one).
 - Writes `~/.xkb` (legacy user root, still searched by libxkbcommon)
   or `$XKB_CONFIG_ROOT` if set. A separate root avoids merging into
@@ -122,7 +122,7 @@ setxkbmap -layout in -variant hin-wx-ext   # X11; or doi-Takr-wx
 ## Windows
 
 1. Open the `.klc` in [MSKLC](https://www.microsoft.com/en-us/download/details.aspx?id=102134)
-   (`windows/hin-wx-ext.klc` or `windows/doi-Takr-wx.klc`).
+   (`windows/hin-wx-ext.klc` or `windows/doi-Dogr-wx.klc`).
 2. Build/install the layout package MSKLC offers.
 3. Select it from the language bar.
 
@@ -130,7 +130,7 @@ Notes:
 
 - Files are UTF-16LE, structured like the WX-plus layout.
 - Linux Shift → column 1; AltGr → Ctrl+Alt; AltGr+Shift → Shift+Ctrl+Alt.
-- Dogri/Takri on Windows is **experimental**: Takri chars are
+- Dogri/Dogra on Windows is **experimental**: Dogra chars are
   supplementary-plane (surrogate-pair ligatures in the .klc). Do not
   re-save that .klc in the MSKLC GUI (it can drop the ligatures);
   build it from the text file instead, and test on Windows.
@@ -159,14 +159,14 @@ Notes:
 
 YAML layouts (`futo/*.yaml`) follow upstream's
 [layout spec](https://github.com/futo-org/futo-keyboard-layouts/blob/main/LayoutSpec.md).
-There is currently no WX/phonetic Hindi layout and no Dogri/Takri
+There is currently no WX/phonetic Hindi layout and no Dogri/Dogra
 layout upstream, so these fill a gap if accepted.
 
 1. Use a FUTO Keyboard **nightly** build.
 2. Enable developer options: Help & Feedback → tap the version code
    several times.
 3. Developer Settings → Custom layouts → paste the YAML file's
-   contents (`futo/hin-wx-ext.yaml` or `futo/doi-takr-wx.yaml`).
+   contents (`futo/hin-wx-ext.yaml` or `futo/doi-dogr-wx.yaml`).
 4. Test with different settings (split keyboard, number row on/off,
    long-press order) before relying on it.
 
@@ -199,10 +199,10 @@ would also need a `mapping.yaml` entry (`hi` / `doi`).
 
 ### Other
 
-- Windows/Takri: supplementary-plane chars need surrogate-pair
-  ligatures (now emitted for every Takri key); verify the MSKLC
+- Windows/Dogra: supplementary-plane chars need surrogate-pair
+  ligatures (now emitted for every Dogra key); verify the MSKLC
   build on a real Windows machine and never re-save in the GUI.
-- Missing Takri font → boxes, though the correct chars are inserted.
+- Missing Dogra font → boxes, though the correct chars are inserted.
 - HeliBoard JSON import is untested on a device; `.txt` is the safe path.
 - FUTO YAML is likewise untested on a device (custom layouts need a
   nightly build with developer options enabled).
@@ -210,11 +210,11 @@ would also need a `mapping.yaml` entry (`hi` / `doi`).
 ## Development
 
 Single source of truth: `linux/hin-wx-ext.xkb` and
-`linux/doi-Takr-wx.xkb` (one file per layout).
+`linux/doi-Dogr-wx.xkb` (one file per layout).
 Never edit generated files by hand.
 
 ```sh
-# 1. Edit linux/hin-wx-ext.xkb and/or linux/doi-Takr-wx.xkb
+# 1. Edit linux/hin-wx-ext.xkb and/or linux/doi-Dogr-wx.xkb
 python3 tools/generate.py           # Windows + Android + previews
 python3 tools/generate.py --check   # coverage + drift checks
 ./install.sh                        # test (validates with xkbcomp/xkbcli)
@@ -223,7 +223,7 @@ python3 tools/generate.py --check   # coverage + drift checks
 Checks enforce:
 
 - `hin-wx-ext` = all of `hin-wx` + exactly the 32 added non-ASCII chars.
-- `doi-Takr-wx` covers all 68 Takri codepoints exactly once.
+- `doi-Dogr-wx` covers all 60 assigned Dogra codepoints exactly once.
 - No generated file has drifted: previews are checked byte-for-byte
   (SVG) and for presence (PNG, regenerated when `rsvg-convert`
   is available).
@@ -239,4 +239,4 @@ Commit the Linux source and generated files together.
 ## Fonts
 
 - Devanagari: e.g. Noto Sans Devanagari.
-- Takri: e.g. Noto Sans Takri (U+11680–U+116B9 and U+116C0–U+116C9).
+- Dogra: e.g. Noto Serif Dogra (U+11800–U+1183B assigned; block U+11800–U+1184F).

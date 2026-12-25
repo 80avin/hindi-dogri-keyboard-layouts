@@ -16,5 +16,5 @@ uninstall:
 	./install.sh --uninstall
 
 test: check
-	python3 -c "import json; [json.load(open(f,encoding='utf-8')) for f in ('heliboard/hin-wx-ext.json','heliboard/doi-Takr-wx.json')]; print('heliboard json ok')"
-	python3 -c "d=open('windows/hin-wx-ext.klc',encoding='utf-16').read(); assert '0967' in d and 'ENDKBD' in d; d=open('windows/doi-Takr-wx.klc',encoding='utf-16').read(); assert '11680' in d and 'ENDKBD' in d; print('klc ok')"
+	python3 -c "import json; [json.load(open(f,encoding='utf-8')) for f in ('heliboard/hin-wx-ext.json','heliboard/doi-Dogr-wx.json')]; print('heliboard json ok')"
+	python3 -c "d=open('windows/hin-wx-ext.klc',encoding='utf-16').read(); assert '0967' in d and 'ENDKBD' in d; d=open('windows/doi-Dogr-wx.klc',encoding='utf-16').read(); assert '11800' in d and 'ENDKBD' in d; print('klc ok')"
